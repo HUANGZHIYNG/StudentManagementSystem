@@ -38,3 +38,20 @@ Student Management System is a Java-based application developed to manage studen
 6. Author
 
 Developed as a Java programming project.
+7. Screenshots
+
+Main Menu
+
+"Main Menu" 
+
+Add Student
+
+"Add Student" 
+
+View Students
+
+"View Students" 
+
+Search Student
+
+"Search Student" 
