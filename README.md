@@ -57,3 +57,10 @@ Search Student
 <img width="725" height="187" alt="屏幕截图 2026-12-05 153658" src="https://github.com/user-attachments/assets/ce22db56-e47d-4c85-b745-d372a04506ab" />
 
 "Search Student" 
+### Update Student
+![Update Student](update-student.png)
+<img width="517" height="211" alt="屏幕截图 2026-12-05 155017" src="https://github.com/user-attachments/assets/52da07f0-6862-4d71-9c85-69e6752dcccb" />
+
+### Delete Student
+![Delete Student](delete-student.png)
+<img width="489" height="188" alt="屏幕截图 2026-12-05 155049" src="https://github.com/user-attachments/assets/d74e27c1-6917-4013-a30d-45ebcc723a81" />
