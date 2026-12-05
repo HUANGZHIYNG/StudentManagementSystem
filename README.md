@@ -64,3 +64,6 @@ Search Student
 ### Delete Student
 ![Delete Student](delete-student.png)
 <img width="489" height="188" alt="屏幕截图 2026-12-05 155049" src="https://github.com/user-attachments/assets/d74e27c1-6917-4013-a30d-45ebcc723a81" />
+## Final Project Report
+
+[Read the Final Project Report](docs/Final-Project-Report.md)
