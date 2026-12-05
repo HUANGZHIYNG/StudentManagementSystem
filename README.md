@@ -70,3 +70,6 @@ Search Student
 ## Test Results
 
 [View Program Test Results](docs/Test-Results.md)
+## System Design
+
+[View System Design](docs/System-Design.md)
