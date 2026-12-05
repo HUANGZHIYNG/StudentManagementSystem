@@ -41,17 +41,19 @@ Developed as a Java programming project.
 7. Screenshots
 
 Main Menu
+<img width="1043" height="312" alt="1201" src="https://github.com/user-attachments/assets/7e7e6754-60fd-4e20-97c9-34b4d39b3bbe" />
 
 "Main Menu" 
 
 Add Student
-
+<img width="904" height="187" alt="屏幕截图 2026-12-05 153606" src="https://github.com/user-attachments/assets/1c447b8f-406c-4478-9175-8f2902b52575" />
 "Add Student" 
 
 View Students
-
+<img width="655" height="200" alt="屏幕截图 2026-12-05 153625" src="https://github.com/user-attachments/assets/1619890c-f540-434a-b12d-461c41cae8fd" />
 "View Students" 
 
 Search Student
+<img width="725" height="187" alt="屏幕截图 2026-12-05 153658" src="https://github.com/user-attachments/assets/ce22db56-e47d-4c85-b745-d372a04506ab" />
 
 "Search Student" 
