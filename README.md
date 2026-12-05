@@ -67,3 +67,6 @@ Search Student
 ## Final Project Report
 
 [Read the Final Project Report](docs/Final-Project-Report.md)
+## Test Results
+
+[View Program Test Results](docs/Test-Results.md)
